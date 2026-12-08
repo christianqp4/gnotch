@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>GNotch</string>
+    <key>CFBundleDisplayName</key>
+    <string>GNotch</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.christianqp4.GNotch</string>
+    <key>CFBundleExecutable</key>
+    <string>GNotch</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.6.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>GNotch shows your next event in the notch and can remind you a few minutes before. It only reads.</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>The evening before a default answer applies, GNotch adds one reminder listing them, so it reaches your iPhone. It only touches the reminders it made.</string>
+    <key>NSRemindersUsageDescription</key>
+    <string>The evening before a default answer applies, GNotch adds one reminder listing them, so it reaches your iPhone. It only touches the reminders it made.</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>GNotch shows your next event in the notch and can remind you a few minutes before. It only reads.</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+</dict>
+</plist>
